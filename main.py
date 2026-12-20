@@ -160,7 +160,7 @@ ellipse(382,272,150,30,NAVY); arc(382,272,150,30,0,math.pi,INK,6)
 star(382,232,26,GOLD)
 # hearts of pride + sparkle
 heart(596,300,26,RED); heart(648,368,18,RED); heart(150,300,18,RED)
-star(660,240,16,GOLD); star(120,170,14,GOLD)
+star(660,240,16,GOLD); star(120,170,14,GOLD); star(560,180,12,GOLD)
 # crumbs
 for cx,cy in [(430,640),(500,648),(640,640),(700,648)]: circ(cx,cy,6,CHOC)
 
